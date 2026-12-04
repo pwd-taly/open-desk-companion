@@ -1,0 +1,30 @@
+# Modified for Open Desk Companion. Apache-2.0 attribution is in NOTICE.
+name: Verify Mac build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 45
+    env:
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build and verify local speech recognition
+        run: bash scripts/setup-mac-voice.sh
+      - name: Package for Apple Silicon
+        run: npm run dist:companion:mac
+      - name: Verify package and signature
+        run: |
+          codesign --verify --deep --strict --verbose=2 'dist-companion/mac-arm64/Open Desk Companion.app'
+          shasum -a 256 dist-companion/*.dmg

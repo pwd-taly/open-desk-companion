@@ -1,0 +1,14 @@
+Open Desk Companion
+
+This project includes modified source from Nūs Companion by Pranav Desu and
+contributors, licensed under the Apache License, Version 2.0.
+
+Upstream: https://github.com/potlakai/nus-companion
+Tag: v0.1.41
+Commit: fffabfbd44f6e57bf80b2425c015617bcbe1074a
+
+Open Desk Companion uses its own name and branding. Nūs and the Knot are
+trademarks of Pranav Desu.
+
+See LICENSE for the Apache License text and THIRD-PARTY.md for notices and
+licenses for third-party portions.
