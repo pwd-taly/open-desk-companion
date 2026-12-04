@@ -1,6 +1,8 @@
 # Open Desk Companion
 
-Ask about your screen by voice or text on an Apple Silicon Mac. Use your own AI provider key in **Settings → AI keys**, or use Claude Code after installing and signing in to it separately.
+Ask about your screen by voice or text on an Apple Silicon Mac. Use your own AI provider key in **Settings → Keys**, or use Claude Code after installing and signing in to it separately.
+
+For Gemini, save an API key in the Gemini row. Google manages eligible credits and usage on the project associated with that key. [Google AI Studio API keys](https://aistudio.google.com/apikey)
 
 ## Privacy
 
